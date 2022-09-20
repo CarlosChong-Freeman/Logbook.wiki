@@ -17,3 +17,13 @@
 ## 重覆名次不跳過
     =SUMPRODUCT((A$2:A$11<A2)*(1/COUNTIF(A$2:A$11,A$2:A$11)))+1
 
+SUMPRODUCT用法: 
+https://github.com/CarlosChong-Freeman/Logbook/wiki/Excel/_edit#sumproduct
+
+出處：https://isvincent.pixnet.net/blog/post/30657298-excel-重覆名次不跳過
+
+# SUMPRODUCT
+_返回對應範圍或陣列之產品的總和_
+
+![](https://support.content.office.net/zh-tw/media/1acbe524-c074-46da-9707-ef3f8ffb84ba.jpg)
+
