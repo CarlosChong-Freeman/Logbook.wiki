@@ -9,3 +9,11 @@
 <img width="617" alt="Screenshot 2022-09-14 at 19 30 44" src="https://user-images.githubusercontent.com/103558923/190142567-652d4587-231d-456f-a7aa-a0b279b33ec7.png">
 
     =REPLACE(A1,2,1,"b")
+
+# RANK
+
+<img width="537" alt="Screenshot 2022-09-20 at 08 43 37" src="https://user-images.githubusercontent.com/103558923/191143051-ee075bc7-e104-47d4-9922-f931fcc6e73a.png">
+
+## 重覆名次不跳過
+    =SUMPRODUCT((A$2:A$11<A2)*(1/COUNTIF(A$2:A$11,A$2:A$11)))+1
+
