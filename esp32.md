@@ -79,7 +79,7 @@ https://github.com/adafruit/Adafruit_SSD1306
 
 
 
-#
+# 觸摸傳感器
 
     void setup()
     {
@@ -92,7 +92,7 @@ https://github.com/adafruit/Adafruit_SSD1306
     }
 
 
-#
+# Deep_Sleep
 
     void setup() {
       // put your setup code here, to run once:
