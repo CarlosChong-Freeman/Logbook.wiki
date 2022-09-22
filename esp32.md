@@ -62,6 +62,10 @@ https://github.com/adafruit/Adafruit_SSD1306
   
     }
 # 霍尔傳感器
+霍爾傳感器首先是實用於測量磁場，此外還可測量產生和影響磁場的物理量
+用途：位置測量、轉速測量、電流測量
+
+代碼：
 
     void setup() {
       // put your setup code here, to run once:
