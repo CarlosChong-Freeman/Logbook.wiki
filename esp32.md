@@ -90,3 +90,18 @@ https://github.com/adafruit/Adafruit_SSD1306
     void loop(){
     Serial.println(touchRead(T2)); // get value using T0->D9 delay(1000);
     }
+
+
+#
+
+    void setup() {
+      // put your setup code here, to run once:
+      pinMode(D9,OUTPUT);
+      digitalWrite(D9,HIGH);
+      delay(1000);
+      digitalWrite(D9,LOW);
+      ESP.deepSleep(5000000);
+    }
+    void loop() {
+      // put your main code here, to run repeatedly:
+    }
