@@ -27,3 +27,10 @@ _返回對應範圍或陣列之產品的總和_
 
 ![](https://support.content.office.net/zh-tw/media/1acbe524-c074-46da-9707-ef3f8ffb84ba.jpg)
 
+
+# STDEV
+_根據樣本來估算標準差。 標準差是用來衡量值與平均值 (平均數) 之間的離散程度。_
+
+# STDEV.S
+_標準差是用來衡量值與平均值 (平均數) 之間的離散程度。_
+![image](https://user-images.githubusercontent.com/103558923/192233463-5a81ea68-9fe1-4cc2-a273-74585e2988c0.gif)
